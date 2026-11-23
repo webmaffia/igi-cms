@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_homepage_highlights",
+  "info": {
+    "displayName": "Highlights"
+  },
+  "options": {},
+  "attributes": {
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "lists": {
+      "type": "component",
+      "component": "highlights.lists",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

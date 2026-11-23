@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sections": {
+    "collectionTypes": {
+      "groups": []
+    },
+    "singleTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "homepage",
+          "id": "grp_76b809c6b5454cd4a67d99dc",
+          "children": [
+            {
+              "uid": "api::homepage.homepage",
+              "type": "contentType"
+            }
+          ]
+        },
+        {
+          "parent": null,
+          "name": "Footer",
+          "id": "grp_bc684b66d021404497a3d896",
+          "children": [
+            {
+              "uid": "api::footer.footer",
+              "type": "contentType"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

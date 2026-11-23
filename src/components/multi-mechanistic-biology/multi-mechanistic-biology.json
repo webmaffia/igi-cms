@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_multi_mechanistic_biology_multi_mechanistic_biologies",
+  "info": {
+    "displayName": "Multi Mechanistic Biology"
+  },
+  "options": {},
+  "attributes": {
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "taglinePrefix": {
+      "type": "string"
+    },
+    "taglineHighlight": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_footer_legal_links",
+  "info": {
+    "displayName": "Legal Links"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string",
+      "default": "/"
+    }
+  },
+  "config": {}
+}

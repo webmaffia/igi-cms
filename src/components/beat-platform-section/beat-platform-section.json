@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_beat_platform_section_beat_platform_sections",
+  "info": {
+    "displayName": "BEAT Platform Section"
+  },
+  "options": {},
+  "attributes": {
+    "elementImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

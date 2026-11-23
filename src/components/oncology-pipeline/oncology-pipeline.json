@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_oncology_pipeline_oncology_pipelines",
+  "info": {
+    "displayName": "Oncology Pipeline"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "cards": {
+      "type": "component",
+      "component": "oncology-pipeline.program-card",
+      "repeatable": true
+    },
+    "button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

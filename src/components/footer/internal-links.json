@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_footer_internal_links",
+  "info": {
+    "displayName": "Internal links"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string",
+      "default": "/"
+    }
+  },
+  "config": {}
+}

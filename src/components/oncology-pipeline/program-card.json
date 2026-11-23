@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_oncology_pipeline_program_cards",
+  "info": {
+    "displayName": "Program Card"
+  },
+  "options": {},
+  "attributes": {
+    "tagline": {
+      "type": "string"
+    },
+    "programName": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "indication": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}
