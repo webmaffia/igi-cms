@@ -1,5 +1,5 @@
 {
-  "name": "fe-igi",
+  "name": "igi-cms",
   "version": "0.1.0",
   "private": true,
   "description": "A Strapi application",
@@ -15,10 +15,10 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/database": "5.62.0",
-    "@strapi/plugin-cloud": "5.62.0",
-    "@strapi/plugin-users-permissions": "5.62.0",
-    "@strapi/strapi": "5.62.0",
+    "@strapi/database": "5.63.0",
+    "@strapi/plugin-cloud": "5.63.0",
+    "@strapi/plugin-users-permissions": "5.63.0",
+    "@strapi/strapi": "5.63.0",
     "pg": "8.20.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
@@ -36,7 +36,7 @@
     "npm": ">=6.0.0"
   },
   "strapi": {
-    "uuid": "3770fa75-2490-4d64-b19e-98e7dbe49266",
-    "installId": "53a0159826997b57464781e5c8281d455dd0e60e94fd2d61e8b0eb2cb07ecbfd"
+    "uuid": "2a8cfbee-879a-40ec-8b74-54dd8ec55247",
+    "installId": "35700adf2e933bff92a95195726e8a700d525a14b3a8f6e46450013c1041794b"
   }
 }
