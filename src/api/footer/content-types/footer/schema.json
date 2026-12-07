@@ -19,7 +19,7 @@
       ]
     },
     "tagline": {
-      "type": "string"
+      "type": "text"
     },
     "linksColumn": {
       "type": "component",

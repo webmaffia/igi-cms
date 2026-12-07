@@ -13,10 +13,10 @@
       ]
     },
     "heading": {
-      "type": "string"
+      "type": "text"
     },
     "headingHighlight": {
-      "type": "string"
+      "type": "text"
     },
     "description": {
       "type": "richtext"

@@ -117,21 +117,6 @@ export async function seedOurApproach(strapi: Core.Strapi) {
     },
   });
 
-  // Public read access for the frontend (find on the single type).
-  const publicRole = await strapi.db
-    .query('plugin::users-permissions.role')
-    .findOne({ where: { type: 'public' } });
-  if (publicRole) {
-    const action = `${UID}.find`;
-    const has = await strapi.db
-      .query('plugin::users-permissions.permission')
-      .findOne({ where: { action, role: publicRole.id } });
-    if (!has) {
-      await strapi.db
-        .query('plugin::users-permissions.permission')
-        .create({ data: { action, role: publicRole.id } });
-    }
-  }
 
   strapi.log.info('[seed] Our Approach content created and published.');
 }

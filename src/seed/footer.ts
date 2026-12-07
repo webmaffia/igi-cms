@@ -1,5 +1,5 @@
 import type { Core } from '@strapi/strapi';
-import { allowPublic, makeUploader } from './helpers';
+import { makeUploader } from './helpers';
 
 const UID = 'api::footer.footer';
 
@@ -24,7 +24,7 @@ export async function seedFooter(strapi: Core.Strapi) {
 
   const data = {
     logo,
-    tagline: 'Multispecific therapeutics, designed for the complexity of cancer.',
+    tagline: 'Multispecific therapeutics,\ndesigned for the complexity of cancer.',
     linksColumn: [
       {
         columnHeading: 'SCIENCE',
@@ -75,6 +75,5 @@ export async function seedFooter(strapi: Core.Strapi) {
     await docs(UID).create({ status: 'published', data });
   }
 
-  await allowPublic(strapi, UID);
   strapi.log.info('[seed] Footer content created and published.');
 }

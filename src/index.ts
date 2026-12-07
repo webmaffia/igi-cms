@@ -5,6 +5,9 @@ import { seedPipeline } from './seed/pipeline';
 import { seedHomepage } from './seed/homepage';
 import { seedFooter } from './seed/footer';
 import { seedNews } from './seed/news';
+import { seedHeader } from './seed/header';
+import { revokePublicAccess } from './seed/helpers';
+import { fixLineBreaks } from './seed/line-breaks';
 
 export default {
   /**
@@ -30,5 +33,8 @@ export default {
     await seedHomepage(strapi); // SEED_HOMEPAGE=true
     await seedFooter(strapi); // SEED_FOOTER=true
     await seedNews(strapi); // SEED_NEWS=true
+    await seedHeader(strapi); // SEED_HEADER=true
+    await fixLineBreaks(strapi); // FIX_LINE_BREAKS=true
+    await revokePublicAccess(strapi); // REVOKE_PUBLIC_ACCESS=true
   },
 };

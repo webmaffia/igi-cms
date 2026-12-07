@@ -1,5 +1,5 @@
 import type { Core } from '@strapi/strapi';
-import { allowPublicFind, makeUploader } from './helpers';
+import { makeUploader } from './helpers';
 
 const UID = 'api::pipeline.pipeline';
 
@@ -126,6 +126,5 @@ export async function seedPipeline(strapi: Core.Strapi) {
     },
   });
 
-  await allowPublicFind(strapi, UID);
   strapi.log.info('[seed] Pipeline content created and published.');
 }

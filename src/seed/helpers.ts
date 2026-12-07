@@ -67,6 +67,33 @@ export async function allowPublic(
   }
 }
 
-// Kept for the page seeds written earlier.
-export const allowPublicFind = (strapi: Core.Strapi, uid: string) =>
-  allowPublic(strapi, uid, ['find']);
+// Removes every public-role permission on the site's content types, so the
+// content API needs an API token (Authorization: Bearer ...). Runs once when
+// REVOKE_PUBLIC_ACCESS=true; the seeds no longer grant public access.
+export async function revokePublicAccess(strapi: Core.Strapi) {
+  if (process.env.REVOKE_PUBLIC_ACCESS !== 'true') return;
+
+  const publicRole = await strapi.db
+    .query('plugin::users-permissions.role')
+    .findOne({ where: { type: 'public' } });
+  if (!publicRole) return;
+
+  const uids = [
+    'api::homepage.homepage',
+    'api::footer.footer',
+    'api::header.header',
+    'api::our-approach.our-approach',
+    'api::beat-platform.beat-platform',
+    'api::pipeline.pipeline',
+    'api::news-article.news-article',
+    'api::category.category',
+  ];
+  const permissions = await strapi.db
+    .query('plugin::users-permissions.permission')
+    .findMany({ where: { role: publicRole.id } });
+  const doomed = permissions.filter((p: any) => uids.some((u) => p.action.startsWith(`${u}.`)));
+  for (const p of doomed) {
+    await strapi.db.query('plugin::users-permissions.permission').delete({ where: { id: p.id } });
+  }
+  strapi.log.info(`[seed] Public access revoked (${doomed.length} permissions removed).`);
+}

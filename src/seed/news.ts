@@ -1,5 +1,5 @@
 import type { Core } from '@strapi/strapi';
-import { allowPublic, makeUploader } from './helpers';
+import { makeUploader } from './helpers';
 
 const ARTICLE = 'api::news-article.news-article';
 const CATEGORY = 'api::category.category';
@@ -69,7 +69,5 @@ export async function seedNews(strapi: Core.Strapi) {
     });
   }
 
-  await allowPublic(strapi, ARTICLE, ['find', 'findOne']);
-  await allowPublic(strapi, CATEGORY, ['find', 'findOne']);
   strapi.log.info('[seed] News articles and categories created and published.');
 }

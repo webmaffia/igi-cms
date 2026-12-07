@@ -1,5 +1,5 @@
 import type { Core } from '@strapi/strapi';
-import { allowPublic, makeUploader } from './helpers';
+import { makeUploader } from './helpers';
 
 const UID = 'api::homepage.homepage';
 
@@ -59,15 +59,16 @@ export async function seedHomepage(strapi: Core.Strapi) {
     hightlights: {
       backgroundImage: sphere,
       lists: [
-        { icon: introIcon2, text: 'Proprietary BEAT® multispecific platform' },
-        { icon: introIcon1, text: 'Clinical-stage oncology pipeline' },
-        { icon: introIcon3, text: 'Lead program partnered with AbbVie' },
+        // A new line in these text fields is a line break on the page
+        { icon: introIcon2, text: 'Proprietary BEAT® multispecific\nplatform' },
+        { icon: introIcon1, text: 'Clinical-stage oncology\npipeline' },
+        { icon: introIcon3, text: 'Lead program partnered with\nAbbVie' },
       ],
     },
     multiMechanisticBiology: {
       backgroundImage: tumorBg,
-      heading: 'Tumors can evade the immune',
-      headingHighlight: 'system through multiple distinct mechanisms',
+      heading: 'Tumors can evade\nthe immune',
+      headingHighlight: 'system through multiple\ndistinct mechanisms',
       description:
         'IGI engineers each therapy to precisely address multiple mechanisms of immune evasion and tumor heterogeneity within a single molecular architecture, with the goal of improving anti-tumor immune responses.',
       taglinePrefix: 'We call this',
@@ -108,7 +109,7 @@ export async function seedHomepage(strapi: Core.Strapi) {
       heading: 'Connect with',
       headingHighlight: 'IGI.',
       description:
-        'For partnership, scientific, media, or general inquiries, please contact us.',
+        'For partnership, scientific, media, or general\ninquiries, please contact us.',
       image: contactBg,
       mobileImage: contactBgMobile,
       button: { text: 'Contact us', href: 'mailto:info@igi.example' },
@@ -128,6 +129,5 @@ export async function seedHomepage(strapi: Core.Strapi) {
     await docs(UID).create({ status: 'published', data });
   }
 
-  await allowPublic(strapi, UID);
   strapi.log.info('[seed] Homepage content created and published.');
 }

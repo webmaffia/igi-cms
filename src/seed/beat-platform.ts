@@ -1,5 +1,5 @@
 import type { Core } from '@strapi/strapi';
-import { allowPublicFind, makeUploader } from './helpers';
+import { makeUploader } from './helpers';
 
 const UID = 'api::beat-platform.beat-platform';
 
@@ -149,6 +149,5 @@ export async function seedBeatPlatform(strapi: Core.Strapi) {
     },
   });
 
-  await allowPublicFind(strapi, UID);
   strapi.log.info('[seed] BEAT Platform content created and published.');
 }

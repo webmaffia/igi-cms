@@ -231,6 +231,31 @@ export interface GlobalSeo extends Struct.ComponentSchema {
   };
 }
 
+export interface HeaderMenuItem extends Struct.ComponentSchema {
+  collectionName: 'components_header_menu_items';
+  info: {
+    description: 'A top-level menu link. Add sub-links to make it a dropdown group on mobile.';
+    displayName: 'Menu Item';
+  };
+  attributes: {
+    children: Schema.Attribute.Component<'header.sub-link', true>;
+    href: Schema.Attribute.String & Schema.Attribute.DefaultTo<'#'>;
+    label: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
+export interface HeaderSubLink extends Struct.ComponentSchema {
+  collectionName: 'components_header_sub_links';
+  info: {
+    description: 'A link under a menu item';
+    displayName: 'Sub Link';
+  };
+  attributes: {
+    href: Schema.Attribute.String & Schema.Attribute.DefaultTo<'#'>;
+    label: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
 export interface HighlightsLists extends Struct.ComponentSchema {
   collectionName: 'components_highlights_lists';
   info: {
@@ -238,7 +263,7 @@ export interface HighlightsLists extends Struct.ComponentSchema {
   };
   attributes: {
     icon: Schema.Attribute.Media<'images'>;
-    text: Schema.Attribute.String;
+    text: Schema.Attribute.Text;
   };
 }
 
@@ -262,8 +287,8 @@ export interface MultiMechanisticBiologyMultiMechanisticBiology
   attributes: {
     backgroundImage: Schema.Attribute.Media<'images'>;
     description: Schema.Attribute.RichText;
-    heading: Schema.Attribute.String;
-    headingHighlight: Schema.Attribute.String;
+    heading: Schema.Attribute.Text;
+    headingHighlight: Schema.Attribute.Text;
     taglineHighlight: Schema.Attribute.String;
     taglinePrefix: Schema.Attribute.String;
   };
@@ -482,6 +507,8 @@ declare module '@strapi/strapi' {
       'global.banner': GlobalBanner;
       'global.button': GlobalButton;
       'global.seo': GlobalSeo;
+      'header.menu-item': HeaderMenuItem;
+      'header.sub-link': HeaderSubLink;
       'highlights.lists': HighlightsLists;
       'homepage.highlights': HomepageHighlights;
       'multi-mechanistic-biology.multi-mechanistic-biology': MultiMechanisticBiologyMultiMechanisticBiology;

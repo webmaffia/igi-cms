@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_header_sub_links",
+  "info": {
+    "displayName": "Sub Link",
+    "description": "A link under a menu item"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "default": "#"
+    }
+  },
+  "config": {}
+}
