@@ -21,6 +21,13 @@
         "images"
       ]
     },
+    "mobileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
     "button": {
       "type": "component",
       "component": "global.button",

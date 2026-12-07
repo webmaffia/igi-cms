@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_pipeline_page_tables",
+  "info": {
+    "displayName": "Table",
+    "description": "Pipeline table: heading, description, column labels and program rows"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "settingLabel": {
+      "type": "string",
+      "default": "Cancer setting"
+    },
+    "stageLabel": {
+      "type": "string",
+      "default": "Development stage"
+    },
+    "partnerLabel": {
+      "type": "string",
+      "default": "Partner / Rights"
+    },
+    "programs": {
+      "type": "component",
+      "component": "pipeline-page.program",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "our_approaches",
+  "info": {
+    "singularName": "our-approach",
+    "pluralName": "our-approaches",
+    "displayName": "Our Approach"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "our-approach.hero",
+      "repeatable": false
+    },
+    "multispecificity": {
+      "type": "component",
+      "component": "our-approach.multispecificity",
+      "repeatable": false
+    },
+    "strategies": {
+      "type": "component",
+      "component": "our-approach.strategies",
+      "repeatable": false
+    },
+    "platform": {
+      "type": "component",
+      "component": "our-approach.cta-section",
+      "repeatable": false
+    },
+    "explore": {
+      "type": "component",
+      "component": "our-approach.cta-section",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "global.seo",
+      "repeatable": false
+    }
+  }
+}

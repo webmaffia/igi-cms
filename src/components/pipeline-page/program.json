@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_pipeline_page_programs",
+  "info": {
+    "displayName": "Program",
+    "description": "One pipeline row. Stage bars: full = reached, half = in progress, empty = not yet"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "showArrow": {
+      "type": "boolean",
+      "default": false
+    },
+    "setting": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "barOne": {
+      "type": "enumeration",
+      "enum": ["full", "half", "empty"],
+      "default": "empty"
+    },
+    "barTwo": {
+      "type": "enumeration",
+      "enum": ["full", "half", "empty"],
+      "default": "empty"
+    },
+    "barThree": {
+      "type": "enumeration",
+      "enum": ["full", "half", "empty"],
+      "default": "empty"
+    },
+    "partner": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

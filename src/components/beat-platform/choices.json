@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_beat_platform_choices_sections",
+  "info": {
+    "displayName": "Choices",
+    "description": "Molecular choices section. Items are placed around the antibody in the order listed (top-left, top-right, bottom-left, bottom-right)."
+  },
+  "options": {},
+  "attributes": {
+    "headingLine1": {
+      "type": "string"
+    },
+    "headingLine2": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "body": {
+      "type": "text"
+    },
+    "antibodyImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "mobileAntibodyImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "items": {
+      "type": "component",
+      "component": "beat-platform.choice",
+      "repeatable": true
+    },
+    "closingText": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

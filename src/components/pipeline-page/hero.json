@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_pipeline_page_heroes",
+  "info": {
+    "displayName": "Hero",
+    "description": "Top banner: eyebrow, heading, one button and background image"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "text"
+    },
+    "cta": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "mobileBackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  },
+  "config": {}
+}

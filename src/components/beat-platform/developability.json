@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_beat_platform_developabilities",
+  "info": {
+    "displayName": "Developability",
+    "description": "Developability section: heading, lead, icon list, button and vesicle image"
+  },
+  "options": {},
+  "attributes": {
+    "headingHighlight": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "lead": {
+      "type": "text"
+    },
+    "items": {
+      "type": "component",
+      "component": "beat-platform.icon-item",
+      "repeatable": true
+    },
+    "button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    },
+    "vesicleImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "mobileVesicleImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  },
+  "config": {}
+}

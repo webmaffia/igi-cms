@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_beat_platform_assemblies",
+  "info": {
+    "displayName": "Assembly",
+    "description": "Reliable assembly section: heading, body, flow image, feature cards and citation"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "body": {
+      "type": "text"
+    },
+    "flowImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "mobileFlowImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "cards": {
+      "type": "component",
+      "component": "beat-platform.feature-card",
+      "repeatable": true
+    },
+    "citation": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

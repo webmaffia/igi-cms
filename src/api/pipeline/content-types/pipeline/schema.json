@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "pipelines",
+  "info": {
+    "singularName": "pipeline",
+    "pluralName": "pipelines",
+    "displayName": "Pipeline"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "pipeline-page.hero",
+      "repeatable": false
+    },
+    "table": {
+      "type": "component",
+      "component": "pipeline-page.table",
+      "repeatable": false
+    },
+    "clinical": {
+      "type": "component",
+      "component": "pipeline-page.clinical",
+      "repeatable": false
+    },
+    "partner": {
+      "type": "component",
+      "component": "our-approach.cta-section",
+      "repeatable": false
+    },
+    "SEO": {
+      "type": "component",
+      "component": "global.seo",
+      "repeatable": false
+    }
+  }
+}

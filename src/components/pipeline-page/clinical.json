@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_pipeline_page_clinicals",
+  "info": {
+    "displayName": "Clinical",
+    "description": "Clinical development section: heading, lead, button, image and trial cards"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "headingHighlight": {
+      "type": "string"
+    },
+    "lead": {
+      "type": "text"
+    },
+    "button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "mobileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "trials": {
+      "type": "component",
+      "component": "pipeline-page.trial",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

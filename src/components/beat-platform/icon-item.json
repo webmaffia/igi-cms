@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_beat_platform_icon_items",
+  "info": {
+    "displayName": "Icon Item",
+    "description": "Icon with one line of text"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

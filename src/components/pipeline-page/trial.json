@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_pipeline_page_trials",
+  "info": {
+    "displayName": "Trial",
+    "description": "A clinical trial card"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "title": {
+      "type": "string"
+    },
+    "meta": {
+      "type": "string"
+    },
+    "linkText": {
+      "type": "string",
+      "default": "View on ClinicalTrials.gov"
+    },
+    "linkUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

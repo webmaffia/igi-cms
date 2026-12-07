@@ -1,4 +1,10 @@
-// import type { Core } from '@strapi/strapi';
+import type { Core } from '@strapi/strapi';
+import { seedOurApproach } from './seed/our-approach';
+import { seedBeatPlatform } from './seed/beat-platform';
+import { seedPipeline } from './seed/pipeline';
+import { seedHomepage } from './seed/homepage';
+import { seedFooter } from './seed/footer';
+import { seedNews } from './seed/news';
 
 export default {
   /**
@@ -16,5 +22,13 @@ export default {
    * This gives you an opportunity to set up your data model,
    * run jobs, or perform some special logic.
    */
-  bootstrap(/* { strapi }: { strapi: Core.Strapi } */) {},
+  async bootstrap({ strapi }: { strapi: Core.Strapi }) {
+    // One-time content seeds; each runs only when its flag is "true" in .env
+    await seedOurApproach(strapi); // SEED_OUR_APPROACH=true
+    await seedBeatPlatform(strapi); // SEED_BEAT_PLATFORM=true
+    await seedPipeline(strapi); // SEED_PIPELINE=true
+    await seedHomepage(strapi); // SEED_HOMEPAGE=true
+    await seedFooter(strapi); // SEED_FOOTER=true
+    await seedNews(strapi); // SEED_NEWS=true
+  },
 };

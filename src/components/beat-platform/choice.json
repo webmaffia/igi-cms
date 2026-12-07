@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_beat_platform_choices",
+  "info": {
+    "displayName": "Choice",
+    "description": "A labelled callout around the antibody diagram"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

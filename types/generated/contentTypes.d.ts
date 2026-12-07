@@ -480,6 +480,42 @@ export interface AdminUser extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiBeatPlatformBeatPlatform extends Struct.SingleTypeSchema {
+  collectionName: 'beat_platforms';
+  info: {
+    displayName: 'BEAT Platform';
+    pluralName: 'beat-platforms';
+    singularName: 'beat-platform';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    assembly: Schema.Attribute.Component<'beat-platform.assembly', false>;
+    bottomLinks: Schema.Attribute.Component<'global.button', true>;
+    choices: Schema.Attribute.Component<'beat-platform.choices', false>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    developability: Schema.Attribute.Component<
+      'beat-platform.developability',
+      false
+    >;
+    hero: Schema.Attribute.Component<'beat-platform.hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::beat-platform.beat-platform'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    SEO: Schema.Attribute.Component<'global.seo', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   collectionName: 'categories';
   info: {
@@ -612,11 +648,80 @@ export interface ApiNewsArticleNewsArticle extends Struct.CollectionTypeSchema {
       'api::news-article.news-article'
     > &
       Schema.Attribute.Private;
+    mobileImage: Schema.Attribute.Media<'images'>;
     publishedAt: Schema.Attribute.DateTime;
     publishedOn: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'global.seo', false>;
     slug: Schema.Attribute.UID<'title'>;
     title: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiOurApproachOurApproach extends Struct.SingleTypeSchema {
+  collectionName: 'our_approaches';
+  info: {
+    displayName: 'Our Approach';
+    pluralName: 'our-approaches';
+    singularName: 'our-approach';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    explore: Schema.Attribute.Component<'our-approach.cta-section', false>;
+    hero: Schema.Attribute.Component<'our-approach.hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::our-approach.our-approach'
+    > &
+      Schema.Attribute.Private;
+    multispecificity: Schema.Attribute.Component<
+      'our-approach.multispecificity',
+      false
+    >;
+    platform: Schema.Attribute.Component<'our-approach.cta-section', false>;
+    publishedAt: Schema.Attribute.DateTime;
+    SEO: Schema.Attribute.Component<'global.seo', false>;
+    strategies: Schema.Attribute.Component<'our-approach.strategies', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiPipelinePipeline extends Struct.SingleTypeSchema {
+  collectionName: 'pipelines';
+  info: {
+    displayName: 'Pipeline';
+    pluralName: 'pipelines';
+    singularName: 'pipeline';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    clinical: Schema.Attribute.Component<'pipeline-page.clinical', false>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    hero: Schema.Attribute.Component<'pipeline-page.hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::pipeline.pipeline'
+    > &
+      Schema.Attribute.Private;
+    partner: Schema.Attribute.Component<'our-approach.cta-section', false>;
+    publishedAt: Schema.Attribute.DateTime;
+    SEO: Schema.Attribute.Component<'global.seo', false>;
+    table: Schema.Attribute.Component<'pipeline-page.table', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1158,6 +1263,13 @@ declare module '@strapi/strapi' {
       'admin::transfer-token': AdminTransferToken;
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
+      'api::beat-platform.beat-platform': ApiBeatPlatformBeatPlatform;
+      'api::category.category': ApiCategoryCategory;
+      'api::footer.footer': ApiFooterFooter;
+      'api::homepage.homepage': ApiHomepageHomepage;
+      'api::news-article.news-article': ApiNewsArticleNewsArticle;
+      'api::our-approach.our-approach': ApiOurApproachOurApproach;
+      'api::pipeline.pipeline': ApiPipelinePipeline;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

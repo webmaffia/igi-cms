@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_our_approach_strategies",
+  "info": {
+    "displayName": "Strategies",
+    "description": "Tailored strategies heading and program cards"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "headingAccent": {
+      "type": "string"
+    },
+    "programs": {
+      "type": "component",
+      "component": "our-approach.program",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

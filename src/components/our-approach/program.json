@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_our_approach_programs",
+  "info": {
+    "displayName": "Program",
+    "description": "A program card (molecule artwork is chosen by the molecule field)"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "kind": {
+      "type": "string"
+    },
+    "note": {
+      "type": "text"
+    },
+    "molecule": {
+      "type": "enumeration",
+      "enum": [
+        "a",
+        "b"
+      ],
+      "default": "a"
+    },
+    "alt": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
